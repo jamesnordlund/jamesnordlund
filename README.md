@@ -16,7 +16,7 @@ Right now, I’m especially interested in:
 
 ## Selected projects
 
-### [System2](https://github.com/jamesnordlund/System2)
+### [System2](https://github.com/DeliberateCode/System2)
 A framework for deliberate, spec-driven, verification-first software engineering with specialized agents and quality gates.
 
 ### [materials](https://github.com/jamesnordlund/materials)
